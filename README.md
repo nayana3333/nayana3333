@@ -1,13 +1,13 @@
 <div align="center">
 
-# Hi, I'm Nayana 👋
+# Nayana S
 
 **Computer Science student building end-to-end AI/ML and full-stack projects**
 
 B.E. Computer Science & Engineering · MVJ College of Engineering, Bengaluru · Class of 2027 · CGPA 8.73
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-connect-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/3nayana-s)
-[![Email](https://img.shields.io/badge/Email-say%20hello-D14836?logo=gmail&logoColor=white)](mailto:nayanas3333@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-3nayana--s-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/3nayana-s)
+[![Email](https://img.shields.io/badge/Email-nayanas3333%40gmail.com-D14836?logo=gmail&logoColor=white)](mailto:nayanas3333@gmail.com)
 ![Open to work](https://img.shields.io/badge/Open%20to-Software%20%2F%20AI%20Engineer%20roles-2ea44f)
 
 </div>
@@ -51,7 +51,7 @@ I'm looking for **software engineering and AI/ML engineering roles and internshi
 
 ## Achievements
 
-- 🥈 2nd Place, Creative Coding Quest, MVJCE
+- 2nd Place, Creative Coding Quest, MVJCE
 - State-Level Qualifier, OpenAI Academy × NxtWave × IndiaAI GenAI Buildathon
 
 ## Leadership
