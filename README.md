@@ -35,6 +35,7 @@ I'm looking for **software engineering and AI/ML engineering roles and internshi
 
 | Project | What it does | Stack |
 |---|---|---|
+| [**TrustChain AI**](https://github.com/nayana3333/trustchain) · [live demo](https://trustchain-nv05.onrender.com) · [video](https://youtu.be/aLlD0aMle3c) | Self-auditing loan decision engine for SpectoV National Hackathon SNH'26 (SNH-AI-05): an LLM reads documents and every figure is quote-checked, sources are weighed by learned reliability, approvals carry a 12% default guarantee, and every step goes into a hash-chained ledger anyone can verify. Sealed test on 4,454 real loans | FastAPI · scikit-learn · Groq · LangGraph · Docker |
 | [**InsightRAG**](https://github.com/nayana3333/InsightRAG-Multi-Document-Research-Assistant) | Multi-document research assistant with hybrid retrieval (dense + BM25 + rank fusion), page-level citations, retrieval and generation evaluation, Prometheus metrics | FastAPI · React · Qdrant · Docker |
 | [**IntegrityIQ**](https://github.com/nayana3333/Integrity-IQ) | Academic-integrity platform fusing semantic similarity, AI-text detection, and stylometric drift; each signal benchmarked on public datasets | FastAPI · LangGraph · IBM Granite · Streamlit |
 | [**CreditIQ**](https://github.com/nayana3333/Credit-IQ) · [live demo](https://credit-iq-five.vercel.app) | Explainable credit-risk decisions with SHAP, calibration checks, and a cost-aware threshold tuner | Flask · React · scikit-learn · XGBoost |
