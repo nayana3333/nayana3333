@@ -47,7 +47,7 @@ I'm looking for **software engineering and AI/ML engineering roles and internshi
 ## Experience
 
 - **Agentic AI Intern**, Edunet Foundation (May–Jun 2026): built IntegrityIQ, benchmarked at 0.95 F1 on AI-text detection and 0.99 F1 on paraphrase detection.
-- **AI Intern**, Edunet Foundation (May–Jun 2026): built InsightRAG with hybrid retrieval, an evaluation harness, and 30 CI-gated tests.
+- **AI Intern**, Edunet Foundation (May–Jun 2026): built InsightRAG with hybrid retrieval, a retrieval evaluation lab, and 115 backend tests.
 - **Data Analytics Intern**, Vodafone Idea Foundation (VOIS) × AICTE (Sep–Oct 2025): hypothesis-driven analysis of 7,789 Netflix titles.
 
 ## Achievements
